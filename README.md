@@ -7,8 +7,9 @@ This part needs to be done by hand as the paper uses Orbis data that I cannot ex
 **Characteristics**
 + Period: 2009-2022
 + Unconsolidated firm data
++ Country: The Netherlands
 
-I would need to extract the following variables:
+**Required Variables**
 + Fixed assets
 + Years
 + ZIP code
