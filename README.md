@@ -28,6 +28,7 @@ As a governance step I will observe whether the total remaining observations wil
 This similarity is a hard required that would point to critical divergence if it does not exist. 
 
 **AI prompts run 1**
+
 I have a Stata panel dataset with one observation per firm-year.
 
 Variables:
