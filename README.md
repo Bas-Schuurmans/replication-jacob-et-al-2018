@@ -28,3 +28,41 @@ As a governance step I will observe whether the total remaining observations wil
 This similarity is a hard required that would point to critical divergence if it does not exist. 
 
 **AI prompts run 1**
+I have a Stata panel dataset with one observation per firm-year.
+
+Variables:
+
+FixAssets
+Years 
+PostCode
+SicCode
+Cash
+TotalAssets
+ProfitBTax
+Sales
+TotalDebt
+Depr
+FirmID 
+
+Please provide Stata code that:
+
+Keeps only observations with Years between 2009 and 2015 (inclusive).
+
+Drops firm-year observations where any of the following variables are missing:
+
+FixAssets
+ProfitBTax
+Cash
+TotalDebt
+TotalAssets
+
+Drops firm-year observations where any of the following variables are negative:
+
+TotalAssets
+Depr
+FixAssets
+Sales
+
+After applying the above filters, drops firms that have fewer than 4 remaining years of observations.
+
+Include comments explaining each step of the code.
