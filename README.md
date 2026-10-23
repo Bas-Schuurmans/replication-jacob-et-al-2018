@@ -156,6 +156,7 @@ Important:
 - Comment all Stata code.
 
 **AI prompts run 2**
+
 Following up on the previous data cleaning, please write Stata code to construct the following variables for the period 2010-2015. Additionally I provide you with a pdf of the paper for which I am replicating Table 3. The Stata code will serve for this replication
 
 The dataset is a firm-year panel identified by FirmID and Year. All lagged values should be calculated within firms after sorting by FirmID Year.
