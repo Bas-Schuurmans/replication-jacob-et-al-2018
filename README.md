@@ -25,7 +25,7 @@ This part needs to be done by hand as the paper uses Orbis data that I cannot ex
 This part will be the first part for which I will use AI assistance by asking AI to provide me with a code to clean the data.
 At first I will have to define the variable names and what they mean. Then I will give AI some tasks to provide code for. This will focus on cutting out for missing and negative data.
 As a governance step I will observe whether the total remaining observations will be similar as in the paper by Jacob et al.
-This similarity is a hard required that would point to critical divergence if it does not show up. 
+This similarity is a hard requirement that would point to critical divergence if it does not show up. 
 
 **AI prompts run 1**
 
