@@ -194,3 +194,196 @@ Important:
 - After all variables have been created, drop observations from 2009.
 - Include validation checks and summary statistics for the created variables.
 - Comment all Stata code.
+
+# Step 4: Running the econometrics and storing the results
+
+In Table 3 the authors report the outputs of 4 regressions. These are based on the following 2 conditions: with or without entropy balancing and with or without ZIP code FEs
+I will ask the AI to generate me a code for all these 4 regressions. When I get the outputs I will visually inspect the coefficients as a governance mechanism. Small numerical differences with the table reported in the paper will not directly be seen as a critical divergence. Larger numerical differences or sign changes will be seen as a critical divergence. One concern here would be the classification of the variable affected. As the previous step already includes some governance step on the composition of this variable, diverging results can potentially be explained by potential divergence in the variable affected. 
+
+**AI prompts run 1**
+
+Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following four Difference-in-Difference-in-Differences (DiDiD) specifications.
+
+Dependent variable:
+InV
+
+Treatment variables:
+- Border
+- Post
+- Affected
+
+Control variables:
+- Cash
+- Size
+- Profit
+- SalesGrow
+- Lev
+
+Standard specification:
+
+InV = β0
+    + β1 Border
+    + β2 Post
+    + β3 Border×Post
+    + β4 Affected×Post
+    + β5 Affected×Border
+    + β6 Affected×Border×Post
+    + Controls
+    + Year Fixed Effects
+    + ε
+
+Use Stata factor-variable notation wherever possible.
+
+Please estimate the following specifications:
+
+1. Standard specification with year fixed effects.
+
+2. Standard specification with year fixed effects and PostCode fixed effects.
+
+3. Standard specification with entropy balancing.
+   - Estimate entropy-balancing weights using pre-treatment characteristics.
+   - Match on:
+        • Size
+        • SalesGrow
+        • Lev
+        • Cash
+        • 2011 industry code
+   - Then estimate the standard specification using the entropy-balancing weights.
+
+4. Specification (3) plus PostCode fixed effects.
+
+For all specifications:
+
+- Cluster standard errors at the firm level.
+- Store all models using eststo.
+- Export results to a publication-ready table.
+- Report all coefficients.
+- Report the adjusted R squared.
+- Report Significance stars:
+    * = p < 0.10
+    ** = p < 0.05
+    *** = p < 0.01
+
+Include all required Stata code, including:
+- entropy balancing,
+- generation/merging of weights,
+- regression estimation,
+- post-estimation tests,
+- and table export.
+
+In the table please also report whether this specification includes controls and year FEs, postcode FEs. Additionally also report the number of observations and the adjusted R square.
+
+For each specification, after estimating the model, please compute and report the difference between:
+
+β(Affected × Border × Post)
+
+and
+
+β(Border × Post)
+
+using an appropriate linear combination.
+
+Please report:
+- Difference estimate
+- Standard error
+- Significance stars:
+    * = p < 0.10
+    ** = p < 0.05
+    *** = p < 0.01
+
+Use Stata's lincom command and include the results in the output table if possible.
+
+
+**AI prompts run 2**
+
+Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following four Difference-in-Difference-in-Differences (DiDiD) specifications. Additionally I provide you with a pdf of the paper for which I am replicating Table 3. The Stata code will serve for this replication.
+
+
+Dependent variable:
+InV
+
+Treatment variables:
+- Border
+- Post
+- Affected
+
+Control variables:
+- Cash
+- Size
+- Profit
+- SalesGrow
+- Lev
+
+Standard specification:
+
+InV = β0
+    + β1 Border
+    + β2 Post
+    + β3 Border×Post
+    + β4 Affected×Post
+    + β5 Affected×Border
+    + β6 Affected×Border×Post
+    + Controls
+    + Year Fixed Effects
+    + ε
+
+Use Stata factor-variable notation wherever possible.
+
+Please estimate the following specifications:
+
+1. Standard specification with year fixed effects.
+
+2. Standard specification with year fixed effects and PostCode fixed effects.
+
+3. Standard specification with entropy balancing.
+   - Estimate entropy-balancing weights using pre-treatment characteristics.
+   - Match on:
+        • Size
+        • SalesGrow
+        • Lev
+        • Cash
+        • 2011 industry code
+   - Then estimate the standard specification using the entropy-balancing weights.
+
+4. Specification (3) plus PostCode fixed effects.
+
+For all specifications:
+
+- Cluster standard errors at the firm level.
+- Store all models using eststo.
+- Export results to a publication-ready table.
+- Report all coefficients.
+- Report the adjusted R squared.
+- Report Significance stars:
+    * = p < 0.10
+    ** = p < 0.05
+    *** = p < 0.01
+
+Include all required Stata code, including:
+- entropy balancing,
+- generation/merging of weights,
+- regression estimation,
+- post-estimation tests,
+- and table export.
+
+In the table please also report whether this specification includes controls and year FEs, postcode FEs. Additionally also report the number of observations and the adjusted R square.
+
+For each specification, after estimating the model, please compute and report the difference between:
+
+β(Affected × Border × Post)
+
+and
+
+β(Border × Post)
+
+using an appropriate linear combination.
+
+Please report:
+- Difference estimate
+- Standard error
+- Significance stars:
+    * = p < 0.10
+    ** = p < 0.05
+    *** = p < 0.01
+
+Use Stata's lincom command and include the results in the output table if possible.
