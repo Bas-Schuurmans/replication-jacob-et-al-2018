@@ -49,6 +49,8 @@ Please provide Stata code that:
 
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
+Drop firms that have fewer than 4 years of observations.
+
 Drops firm-year observations where any of the following variables are missing:
 
 FixAssets
@@ -63,8 +65,6 @@ TotalAssets
 Depr
 FixAssets
 Sales
-
-After applying the above filters, drops firms that have fewer than 4 remaining years of observations.
 
 Include comments explaining each step of the code.
 
@@ -91,6 +91,8 @@ Please provide Stata code that:
 
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
+Drop firms that have fewer than 4 years of observations.
+
 Drops firm-year observations where any of the following variables are missing:
 
 FixAssets
@@ -105,8 +107,6 @@ TotalAssets
 Depr
 FixAssets
 Sales
-
-After applying the above filters, drops firms that have fewer than 4 remaining years of observations.
 
 Include comments explaining each step of the code.
 
