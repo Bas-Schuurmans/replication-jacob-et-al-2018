@@ -21,7 +21,7 @@ This part needs to be done by hand as the paper uses Orbis data that I cannot ex
 + Total debt
 + Depreciation
 
-# Step 2: Data Cleaning
+# Step 2a: Data Cleaning
 This part will be the first part for which I will use AI assistance by asking AI to provide me with a code to clean the data.
 At first I will have to define the variable names and what they mean. Then I will give AI some tasks to provide code for. This will focus on cutting out for missing and negative data.
 As a governance step I will observe whether the total remaining observations will be similar as in the paper by Jacob et al.
@@ -112,6 +112,8 @@ Cuts the day and month out of the Years variable, (ddmmmyyyy to yyyy)
 
 Include comments explaining each step of the code.
 
+
+# Step 2b: Data Merging
 
 
 # Step 3: Transforming the variables
