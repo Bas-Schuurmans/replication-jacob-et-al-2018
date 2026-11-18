@@ -66,6 +66,8 @@ Depr
 FixAssets
 Sales
 
+
+Cuts the day and month out of the Years variable, (ddmmmyyyy to yyyy)
 Include comments explaining each step of the code.
 
 
@@ -107,6 +109,8 @@ TotalAssets
 Depr
 FixAssets
 Sales
+
+Cuts the day and month out of the Years variable, (ddmmmyyyy to yyyy)
 
 Include comments explaining each step of the code.
 
