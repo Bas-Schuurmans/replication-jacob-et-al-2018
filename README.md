@@ -48,7 +48,7 @@ Please provide Stata code that:
 
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
-Drop firms that have fewer than 4 years of observations.
+Drop firms that have fewer than 4 years of observations in period 2010-2015.
 
 Drops firm-year observations where any of the following variables are missing:
 
@@ -91,7 +91,7 @@ Please provide Stata code that:
 
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
-Drop firms that have fewer than 4 years of observations.
+Drop firms that have fewer than 4 years of observations in period 2010-2015.
 
 Drops firm-year observations where any of the following variables are missing:
 
