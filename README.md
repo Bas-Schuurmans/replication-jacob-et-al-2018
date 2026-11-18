@@ -36,7 +36,6 @@ Variables:
 FixAssets
 Years 
 PostCode
-SicCode
 Cash
 TotalAssets
 ProfitBTax
@@ -80,7 +79,6 @@ Variables:
 FixAssets
 Years 
 PostCode
-SicCode
 Cash
 TotalAssets
 ProfitBTax
