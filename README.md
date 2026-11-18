@@ -5,7 +5,7 @@ Replication study of the first part of the Jacob et al. (2018) paper on the Dutc
 This part needs to be done by hand as the paper uses Orbis data that I cannot extract with an AI. 
 
 **Characteristics**
-+ Period: 2009-2022
++ Period: 2009-2021
 + Unconsolidated firm data
 + Country: The Netherlands
 
