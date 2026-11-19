@@ -46,6 +46,8 @@ FirmID
 
 Please provide Stata code that:
 
+Cuts out all firms with a FirmID (which is the BvD identifier) that does not start with NL
+
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
 Drop firms that have fewer than 4 years of observations in period 2010-2015.
@@ -88,6 +90,8 @@ Depr
 FirmID 
 
 Please provide Stata code that:
+
+Cuts out all firms with a FirmID (which is the BvD identifier) that does not start with NL
 
 Keeps only observations with Years between 2009 and 2015 (inclusive).
 
