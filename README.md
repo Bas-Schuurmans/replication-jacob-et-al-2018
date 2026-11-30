@@ -152,8 +152,6 @@ SalesGrow = Ln(GrowSalesR)
 
 Lev = TotalDebt_t / TotalAssets_t
 
-Additionally, identify which two-digit SIC industries were affected by the Dutch standard VAT rate increase from 19% to 21% in 2012. Explain the classification used and provide Stata code defining:
-
 Affected = 1 for affected firms
 Affected = 0 otherwise
 
@@ -166,7 +164,7 @@ Important:
 
 **AI prompts run 2**
 
-Following up on the previous data cleaning, please write Stata code to construct the following variables for the period 2010-2015. Additionally I provide you with a pdf of the paper for which I am replicating Table 3. The Stata code will serve for this replication
+Following up on the previous data cleaning, please write Stata code to construct the following variables for the period 2010-2015. Additionally I provide you with a pdf of the paper for which I am replicating Table 2A (only for the full sample). The Stata code will serve for this replication
 
 The dataset is a firm-year panel identified by FirmID and Year. All lagged values should be calculated within firms after sorting by FirmID Year.
 
@@ -192,8 +190,6 @@ SalesGrow = Ln(GrowSalesR)
 
 Lev = TotalDebt_t / TotalAssets_t
 
-Additionally, identify which two-digit SIC industries were affected by the Dutch standard VAT rate increase from 19% to 21% in 2012. Explain the classification used and provide Stata code defining:
-
 Affected = 1 for affected firms
 Affected = 0 otherwise
 
@@ -211,7 +207,7 @@ I will ask the AI to generate me a code for only 1 of these 2 regressions, the v
 
 **AI prompts run 1**
 
-Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following four Difference-in-Difference-in-Differences (DiDiD) specifications.
+Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following Difference-in-Difference (DiD) specification.
 
 Dependent variable:
 InV
@@ -219,7 +215,6 @@ InV
 Treatment variables:
 - Border
 - Post
-- Affected
 
 Control variables:
 - Cash
@@ -232,65 +227,20 @@ Standard specification:
 
 InV = β0
     + β1 Border
-    + β2 Post
     + β3 Border×Post
-    + β4 Affected×Post
-    + β5 Affected×Border
-    + β6 Affected×Border×Post
     + Controls
     + Year Fixed Effects
+    + Postcode ZIP Effects
     + ε
 
+Run this regression for:
+-all firms
+- only firms where affected = 1 
+- only firms where affected = 0
 Use Stata factor-variable notation wherever possible.
 
-Please estimate the following specifications:
-
-1. Standard specification with year fixed effects.
-
-2. Standard specification with year fixed effects and PostCode fixed effects.
-
-3. Standard specification with entropy balancing.
-   - Estimate entropy-balancing weights using pre-treatment characteristics.
-   - Match on:
-        • Size
-        • SalesGrow
-        • Lev
-        • Cash
-        • 2011 industry code
-   - Then estimate the standard specification using the entropy-balancing weights.
-
-4. Specification (3) plus PostCode fixed effects.
-
-For all specifications:
-
-- Cluster standard errors at the firm level.
-- Store all models using eststo.
-- Export results to a publication-ready table.
-- Report all coefficients.
-- Report the adjusted R squared.
-- Report Significance stars:
-    * = p < 0.10
-    ** = p < 0.05
-    *** = p < 0.01
-
-Include all required Stata code, including:
-- entropy balancing,
-- generation/merging of weights,
-- regression estimation,
-- post-estimation tests,
-- and table export.
 
 In the table please also report whether this specification includes controls and year FEs, postcode FEs. Additionally also report the number of observations and the adjusted R square.
-
-For each specification, after estimating the model, please compute and report the difference between:
-
-β(Affected × Border × Post)
-
-and
-
-β(Border × Post)
-
-using an appropriate linear combination.
 
 Please report:
 - Difference estimate
@@ -305,7 +255,8 @@ Use Stata's lincom command and include the results in the output table if possib
 
 **AI prompts run 2**
 
-Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following four Difference-in-Difference-in-Differences (DiDiD) specifications. Additionally I provide you with a pdf of the paper for which I am replicating Table 3. The Stata code will serve for this replication.
+Following the previous data cleaning and variable construction steps, please write Stata code to estimate the following Difference-in-Difference (DiD) specification.Additionally I provide you with a pdf of the paper for which I am replicating Table 2A (only the full sample results). The Stata code will serve for this replication.
+
 
 
 Dependent variable:
@@ -314,7 +265,6 @@ InV
 Treatment variables:
 - Border
 - Post
-- Affected
 
 Control variables:
 - Cash
@@ -327,65 +277,20 @@ Standard specification:
 
 InV = β0
     + β1 Border
-    + β2 Post
     + β3 Border×Post
-    + β4 Affected×Post
-    + β5 Affected×Border
-    + β6 Affected×Border×Post
     + Controls
     + Year Fixed Effects
+    + Postcode ZIP Effects
     + ε
 
+Run this regression for:
+-all firms
+- only firms where affected = 1 
+- only firms where affected = 0
 Use Stata factor-variable notation wherever possible.
 
-Please estimate the following specifications:
-
-1. Standard specification with year fixed effects.
-
-2. Standard specification with year fixed effects and PostCode fixed effects.
-
-3. Standard specification with entropy balancing.
-   - Estimate entropy-balancing weights using pre-treatment characteristics.
-   - Match on:
-        • Size
-        • SalesGrow
-        • Lev
-        • Cash
-        • 2011 industry code
-   - Then estimate the standard specification using the entropy-balancing weights.
-
-4. Specification (3) plus PostCode fixed effects.
-
-For all specifications:
-
-- Cluster standard errors at the firm level.
-- Store all models using eststo.
-- Export results to a publication-ready table.
-- Report all coefficients.
-- Report the adjusted R squared.
-- Report Significance stars:
-    * = p < 0.10
-    ** = p < 0.05
-    *** = p < 0.01
-
-Include all required Stata code, including:
-- entropy balancing,
-- generation/merging of weights,
-- regression estimation,
-- post-estimation tests,
-- and table export.
 
 In the table please also report whether this specification includes controls and year FEs, postcode FEs. Additionally also report the number of observations and the adjusted R square.
-
-For each specification, after estimating the model, please compute and report the difference between:
-
-β(Affected × Border × Post)
-
-and
-
-β(Border × Post)
-
-using an appropriate linear combination.
 
 Please report:
 - Difference estimate
@@ -396,3 +301,4 @@ Please report:
     *** = p < 0.01
 
 Use Stata's lincom command and include the results in the output table if possible.
+
